@@ -1,0 +1,10 @@
+{
+  "id": "html-richtext-editor",
+  "name": "HTML RichText Editor",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "HTML-first WYSIWYG rich text editor for Obsidian with an Editing Toolbar-inspired UI, strict Obsidian HTML whitelist, nested highlights, and seamless Obsidian core integration.",
+  "author": "Custom",
+  "authorUrl": "",
+  "isDesktopOnly": false
+}
